@@ -1,8 +1,8 @@
 {
  "username": "mesrobyan77",
- "total": 113,
- "current_streak": 53,
- "longest_streak": 53,
+ "total": 114,
+ "current_streak": 54,
+ "longest_streak": 54,
  "best_day": {
   "date": "2026-02-09",
   "count": 11,
@@ -21,7 +21,7 @@
   "2026-08": 6,
   "2026-09": 8,
   "2026-10": 30,
-  "2026-11": 29
+  "2026-11": 30
  },
  "days": [
   {
@@ -1846,6 +1846,11 @@
   },
   {
    "date": "2026-11-29",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-11-30",
    "count": 0,
    "level": 0
   }
